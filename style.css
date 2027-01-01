@@ -1,0 +1,347 @@
+    body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: rgb(106, 126, 170);
+    padding: 0;
+    line-height: 1.6;
+    color: white;
+}
+
+.nav {
+    display: flex;
+    background-color: rgb(222, 213, 245);
+    padding: 7px 10px;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    height: 9%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    letter-spacing: 4px;
+    font-size: 2.4rem;
+    color: rgba(70, 62, 179, 1);
+    opacity: 1;
+    font-weight: 800 ;
+    padding: 5px
+}
+
+ul {
+    display: flex;
+    list-style: none;
+}
+
+
+.nav ul li a {
+    font-size: 1.5rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 700;
+    color:  rgba(70, 62, 179, 1);
+    text-decoration: none;
+    padding: 20px 30px;
+    cursor: pointer;
+}
+
+.nav ul li a:hover {
+    color: rgb(132, 123, 214);
+}
+
+.nav .More li a {
+    font-size: 1.5rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    color: rgba(70, 62, 179, 1);
+    font-weight: 700;
+    text-decoration: none;
+}
+.nav .More li {
+    margin: 10px 5px;
+    border-bottom: 5px groove rgb(222, 213, 245);
+}
+
+
+.nav .More{
+    position: fixed;
+    top: 60; 
+    box-shadow:  -10px 5px 60px 1px black;
+    border-radius: 10px;
+    margin: 10px 6px;
+    background: rgb(222, 213, 245);
+    width: 50%;
+    height: 40%;
+    display: none;
+    padding: 10px 5px;
+}
+
+.nav ul li:hover .More {
+    display: block;
+}
+
+.banner{
+    margin-top: 5%;
+    background-image: url('https://images.theconversation.com/files/578175/original/file-20240227-28-cejldv.jpg?ixlib=rb-4.1.0&rect=0%2C0%2C7668%2C3828&q=45&auto=format&w=1356&h=668&fit=crop');   
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+    height: 570px;
+    position: relative;
+    color:white;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 20px 100px;
+}
+
+.banner-content {
+ background-color: rgba(55, 76, 194, 0.8);
+border-radius: 30px;
+padding: 50px 10px;
+
+box-shadow: -5px 5px 20px 10px black;
+}
+
+.banner h2 {
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+font-size: 2.2rem;
+margin: 15px 20px;
+}
+
+.banner p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.4rem;
+    margin: 40px 200px;
+}
+
+.bluebtn {
+    background-color: rgba(70, 62, 179, 1);
+    font-size: large;
+    padding: 12px 30px;
+    color: white;
+    margin: 30px 5px;    
+    border: 1PX Solid white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+}
+
+
+.whitebtn {
+    text-decoration: none;
+    background-color: white;
+    font-size: large;
+    padding: 12px 30px;
+    color: rgba(70, 62, 179, 1);
+    border: 1PX Solid rgba(70, 62, 179, 1);
+    border-radius: 30px;
+    margin: 30px 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.trust {
+    background-color: rgba(70, 62, 179, 1);
+    display: flex;
+    color: white;
+    padding: 3rem 2rem;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+
+}
+
+.trust-h {
+    font-size: 3rem ;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 5px;
+    margin: 10px;
+}
+
+.trust-p {
+    font-size: 1.5rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif  ;
+}
+
+.about {
+    background-color: rgb(106, 126, 170);
+    padding: 70px 50px;
+    border-bottom: 5px groove white ;
+}
+
+.about-container {
+    display: flex;
+    margin: 20px;
+}
+
+.about-text {
+    margin:     20px;
+    font-size: 1.3rem;
+    color: white;
+}
+
+.A-image img {
+    border: 0.42rem groove white ;
+    border-radius: 30px;
+}
+
+.services {
+    background-color: rgb(106, 126, 170);
+    text-align: center;
+    font-size: 2rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.service {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.services-card {
+    border: 2px solid white;
+    background-color: rgba(70, 62, 179, 1);
+    align-items: center ;
+    text-align: center;
+    font-size: 1.3rem;
+    padding: 10px;
+    margin: 20px 20px;
+    border-radius: 20px;
+}
+
+.contact {
+    background-color: rgba(70, 62, 179, 1);
+    padding: 3px;
+    font-size: 1.3rem;
+    margin: 10px 0;
+    text-align: center;
+}
+
+
+.contact-form {
+    justify-content: center;
+    background-color: rgba(70, 62, 179, 1);
+    margin: 50px;
+    font-size: 1.3rem;
+    border-radius: 30px;
+}
+
+.contact-container {
+    text-align: center;
+}
+
+label {
+    display: block;
+}
+
+input {
+    border-radius: 20px;
+    width: 100%;
+    background-color: rgb(240, 255, 246);
+}
+
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.form-group input, 
+.form-group textarea{
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    resize: vertical;
+}
+
+.site-footer {
+    text-align: center;
+    background-color: rgba(70, 62, 179, 1);
+    padding: 20px 5px;
+}
+
+.footer-container{
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: auto;
+    gap: 40px;
+}
+
+.footer-logo h3{
+    color: #fff;
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.footer-info p{
+   margin: 5px 0;
+}
+
+.footer-bottom{
+    text-align: center;
+    padding-top: 20px;
+    color: #ccc;
+    font-size: 1rem;
+}
+
+
+.blog {
+    background-color: rgba(70, 62, 179, 1);
+    padding: 3px;
+    font-size: 1.3rem;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.blog-post {
+    display: flex;
+    gap: 15px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+    border-radius: 8px;
+  }
+  
+  .post-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+    object-fit: cover;
+  }
+  
+  .post-content {
+    flex: 1;
+  }
+  
+  .post-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  .post-desc {
+    font-size: 14px;
+    margin: 8px 0;
+  }
+  
