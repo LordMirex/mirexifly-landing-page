@@ -24,13 +24,15 @@ A static landing page for a service/tech brand called "MIREXIFLY", built with pl
 
 ## Files
 
-- `index.html` — the page
+- `desktop.html` — the original page, untouched
+- `index.html` — a small wrapper that shows `desktop.html` at desktop width and scales it to fit phones
 - `style.css` — styles
 
 ## How to view
 
-Open `index.html` in a browser.
+Open `index.html` (or `desktop.html`) in a browser.
 
 ## Notes
 
 - This is a course project from 2025. The buttons and links are placeholders.
+- The page was built desktop-first. On phones it is displayed at desktop width and scaled to fit the screen; pinch to zoom in.

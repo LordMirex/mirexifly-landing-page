@@ -1,153 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple landing Page</title>
-    <link rel="stylesheet" href="style.css">
-</head> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1280">
+<title>Simple landing Page</title>
+<style>html { background: rgb(106, 126, 170); }</style>
+</head>
 <body>
-    <nav class="nav">
-
-         <div class="logo">MIREXIFLY</div>
-         <ul>
-<li><a href="index.html##">Products</a></li>
-<li><a href="index.html##">Resourses</a></li>
-<li><a href="index.html##">Company</a></li>
-<li><a href="index.html##">Pricing</a></li>
-<li>
-    <a href="index.html##">View More<span class="down">▼</span> </a> 
-    <ul class="More">
-
-    <li><a href="#">Services</a></li>
-    <li><a href="##">Support</a></li>
-    <li><a href="#">Contact</a></li>
-    <li><a href="#">About</a></li>
-    <li><a href="https://infoblog.clickrz.site">Blog</a></li>
-        </ul>
-
-    </nav>
-
-<section class="banner">
-    <div class="banner-content">
-<h2>
-Welcome to Mirexifly Bringing you the best flight offers
-</h2>
-<p>Known for User Satisfactory boosting of more than 1Million successful Flights, Accomodations and Logistics Bookings</p>
-        <a href="#" class="bluebtn">SIGNUP</a>
-        <a href="#" class=whitebtn>REQUEST A DEMO</a>
-
-    </div>
-</section>
-
-<section class="trust">
-    <div class="trust-h">100%
-    <div class="trust-p">customer satisfaction</div>
-    </div>
-
-<div class="trust-h">24/7
-    <div class="trust-p">Support Availibility</div>
-</div>
-<div class="trust-h">1M +
-    <div class="trust-p">Happy Clients</div>
-</div>
-
-<div class="trust-h">30s
-    <div class="trust-p">Average Response Time
-    </div>
-
-</section>
-
-<section class="about">
-  <div class="about-container">
-            <div class="A-image">
-                <img src="https://plus.unsplash.com/premium_photo-1683120730432-b5ea74bd9047?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8T0ZGSUNFfGVufDB8fDB8fHww" alt="">
-            </div>
-             <div class="about-text">
-                <h2>What do we do?</h2>
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci, beatae quos consequatur ullam voluptatum sed fugiat, tenetur consequuntur dolores dolor consectetur accusantium sequi veniam, excepturi praesentium cumque ipsam deserunt iure?</p>
-             <a href="#" class="bluebtn">Learn More</a>
-            </div>
-        </div>
-</section>
-
-<section class="services">
-    <h1>Services we offer</h1>
-<div class="service">
-    <div class="services-card"> 
-        <h1>Support</h1>
-        <p>connect with customer across email, chat, phone and social media from one unified dashboard Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus corporis commodi, natus quasi illum esse doloribus earum, exercitationem nulla non maxime soluta possimus ratione tenetur, delectus ipsam aliquid iusto distinctio!</p>
-    </div>
-    <div class="services-card"> 
-        <h1>Support</h1>
-        <p>connect with customer across email, chat, phone and social media from one unified dashboard Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus corporis commodi, natus quasi illum esse doloribus earum, exercitationem nulla non maxime soluta possimus ratione tenetur, delectus ipsam aliquid iusto distinctio!</p>
-    </div>
-    <div class="services-card"> 
-        <h1>Support</h1>
-        <p>connect with customer across email, chat, phone and social media from one unified dashboard Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure nemo esse eligendi quam et libero eum temporibus cum culpa odit, ea repellat nulla aut saepe incidunt natus molestiae, enim voluptate.</p>
-    </div>
-</div>
-
-</section>
-
-<section class="contact">
-    <div class="board"> <h1>Ready to build something amazing </h1>
-        <p>Lets prepare grow together and flourish</p></div>
-</section>
-
-<section class="contact-form">
-    <div class="contact-container">
-        <h2>Contact Us</h2>
-        <p>Send us a message today</p>
-        <form class="contact-form" action="">
-            <div class="form-group">
-                <label for="">Your Name</label>
-                <input type="text" name="" placeholder="enter fullname" id="">
-            </div>
-            <div class="form-group">
-                <label for="">Your Email Address</label>
-                <input type="text" name="" placeholder="enter email address" id="">
-            </div>
-           
-            <div class="form-group">
-                <label for=""> Your Phone Number</label>
-                <input type="number" name="" placeholder="enter phone number" id="">
-            </div>
-           
-
-            <div class="form-group">
-                <label for=""> Your Passport Number</label>
-                <input type="number" name="" placeholder="enter Passport number" id="">
-            </div>
-           
-
-            <div class="form-group">
-                <label for="">Why are you Travelling</label>
-                <textarea name="" placeholder="Narrate your travel purpose" id=""></textarea>
-            </div>
-            <button class="whitebtn" type="button">SIGNUP</button>
-        </form>
-    </div>
-</section>
-
- 
-</section>
-
-        <footer class="site-footer">
-            <div class="footer-container">
-                <div class="footer-logo">
-                    <h3>MIREXIFLY</h3>
-                </div>
-                <div class="footer-info">
-                    <p>connect@mirexifly</p>
-                    <p>UPPER SAKPONBA ROAD, BENIN CITY, EDO STATE</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Mirexifly, All right reserved</p>
-            </div>
-        </footer>
-
-</section>
+<script>
+function fitHeader() {
+  var nav = document.querySelector('.nav');
+  var banner = document.querySelector('.banner');
+  document.body.style.paddingTop = '';
+  if (!nav || !banner || innerWidth !== 1280 || screen.width >= 1280) return;
+  var overlap = nav.getBoundingClientRect().height - (banner.getBoundingClientRect().top + scrollY);
+  if (overlap > 0) document.body.style.paddingTop = overlap + 'px';
+}
+function start() {
+  fitHeader();
+  [100, 400, 1200, 2500].forEach(function (ms) { setTimeout(fitHeader, ms); });
+  addEventListener('resize', fitHeader);
+  document.querySelectorAll('img').forEach(function (img) { img.addEventListener('load', fitHeader); });
+  var sheet = document.querySelector('link[rel="stylesheet"]');
+  if (sheet) sheet.addEventListener('load', fitHeader);
+}
+fetch('desktop.html').then(function (r) { return r.text(); }).then(function (text) {
+  var doc = new DOMParser().parseFromString(text, 'text/html');
+  document.title = doc.title;
+  doc.head.querySelectorAll('link[rel="stylesheet"], style').forEach(function (n) { document.head.appendChild(n); });
+  while (doc.body.firstChild) { document.body.appendChild(doc.body.firstChild); }
+  start();
+});
+</script>
 </body>
 </html>
